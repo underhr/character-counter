@@ -1,0 +1,198 @@
+$neutral900: #12131A;
+$neutral800: #21222C;
+$neutral700: #2A2B37;
+$neutral600: #404254;
+$neutral200: #E4E4EF;
+$neutral100: #F2F2F7;
+$purple500: #C27CF8;
+$purple400: #D3A0FA;
+$yellow500: #FF9F00;
+$orange800: #DA3701;
+$orange500: #FE8159;
+
+* {
+    margin: 0;
+}
+
+@font-face {
+    font-family: dmsans;
+    src: url('../assets/fonts/DM_Sans/DMSans-VariableFont_opsz\,wght.ttf');
+}
+@mixin flex($justify, $align, $direction) {
+    display: flex;
+    justify-content: $justify;
+    align-items: $align;
+    flex-direction: $direction;
+}
+
+.hidden {
+    display: none;
+}
+
+body {
+    background-image: url('../assets/images/bg-dark-theme.png');
+    @include flex(flex-start, center, column);
+    font-family: dmsans;
+}
+
+main {
+    width: 990px;
+    margin: 32px;
+}
+
+header {
+    @include flex(space-between, center, row);
+
+    #dark-mode-container {
+        background-color: $neutral700;
+        height: 44px;
+        width: 44px;
+        border-radius: 8px;
+        @include flex(center, center, row);
+        cursor: pointer;
+    }
+}
+
+h1 {
+    font-size: 64px;
+    letter-spacing: -1px;
+    text-align: center;
+    color: $neutral100;
+    font-weight: 550;
+    margin: 48px;
+}
+
+textarea {
+    //box styles
+    background-color: $neutral800;
+    border: 2px solid $neutral700;
+    border-radius: 12px;
+    width: 100%;
+    height: 200px;
+    padding: 18px;
+    box-sizing: border-box;
+    //text styles
+    color: $neutral200;
+    font-size: 20px;
+    line-height: 140%;
+    letter-spacing: -0.6px;
+}
+
+#options-container {
+    @include flex(flex-start, center, row);
+    width: 100%;
+    position: relative;
+    font-size: 16px;
+    line-height: 130%;
+    letter-spacing: -0.6px;
+    color: $neutral200;
+    margin-top: 16px;
+    #checkboxes {
+        @include flex(flex-start, center, row);
+        input {
+            margin-right: 10px;
+            appearance: none;
+            height: 16px;
+            width: 16px;
+            border: 2px solid $neutral200;
+            border-radius: 4px;
+            cursor: pointer;
+            &:checked {
+                background-image: url('../assets/images/icon-check.svg');
+                background-color: $purple500;
+                border-color: $purple500;
+            }
+        }
+        label {
+            margin-right: 24px;
+            cursor: pointer;
+        }
+    }
+    span {
+        position: absolute;
+        right: 0;
+    }
+}
+
+#stats-container {
+    height: 150px;
+    @include flex(space-between, center, row);
+    gap: 16px;
+    margin-top: 48px;
+    margin-bottom: 24px;
+    color: $neutral900;
+    div {
+        height: 100%;
+        width: 100%;
+        background-repeat: no-repeat;
+        background-position: 115%;
+        border-radius: 12px;
+        padding: 16px;
+        box-sizing: border-box;
+        @include flex(center, flex-start, column);
+        #character-count, #word-count, #sentence-count {
+            font-weight: bold;
+            font-size: 64px;
+            line-height: 100%;
+            letter-spacing: -1px;
+        }
+        .stats-title {
+            font-size: 20px;
+            line-height: 140%;
+            letter-spacing: -0.6px;
+        }
+    }
+    #stats-characters {
+        background-image: url('../assets/images/pattern-character-count.svg');
+        background-color: $purple400;
+    }
+    #stats-words {
+        background-image: url('../assets/images/pattern-word-count.svg');
+        background-color: $yellow500;
+    }
+    #stats-sentences {
+        background-image: url('../assets/images/pattern-sentence-count.svg');
+        background-color: $orange500;
+    }
+}
+
+#density-container {
+    color: $neutral200;
+    h2 {
+        font-size: 24px;
+        line-height: 130%;
+        letter-spacing: -1px;
+        font-weight: 500;
+    }
+    #density-bars {
+        margin: 20px 0px;
+        @include flex(center, stretch, column);
+        gap: 12px;
+        .density-bar-row {
+            //E 40 (16.06%)
+            @include flex(space-between, center, row);
+            gap: 14px;
+            .density-bar {
+                //actual bar
+                background-color: $neutral800;
+                height: 12px;
+                border-radius: 999px;
+                width: 86%;
+                .bar-progress {
+                    background-color: $purple400;
+                    height: 100%;
+                    width: 30%;
+                    border-radius: 999px;
+                }
+            }
+        }
+    }
+    p{
+        font-size: 16px;
+        line-height: 130%;
+        letter-spacing: -0.6px;
+    }
+    #see-more {
+        cursor: pointer;
+    }
+}

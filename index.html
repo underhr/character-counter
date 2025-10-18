@@ -5,32 +5,79 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
-  <link rel="stylesheet" type="text/css" href="styles.css">
+  <link rel="stylesheet" type="text/css" href="styles/styles.css">
   
   <title>Frontend Mentor | Character counter</title>
 </head>
 <body>
+  <main>
+    <header>
+      <img src="assets/images/logo-dark-theme.svg" alt="Character Counter Logo">
+      <div id="dark-mode-container">
+        <img src="assets/images/icon-sun.svg" alt="Light/Dark Mode Symbol">
+      </div>
+    </header>
 
-  Analyze your text in real-time.
+    <h1>Analyze your text<br>in real-time.</h1>
 
-  Start typing here… (or paste your text)
+    <textarea id="textarea">Start typing here… (or paste your text)</textarea>
 
-  Exclude Spaces
-  Set Character Limit
+    <div id="options-container">
+      <div id="checkboxes">
+        <input type="checkbox" id="spaces" name="spaces">
+        <label for="spaces">Exclude Spaces</label>
+        <input type="checkbox" id="charLimit" name="charLimit">
+        <label for="charLimit">Set Character Limit</label>
+      </div>
 
-  Approx. reading time: <!-- Insert number --> minutes
+      <span>Approx. reading time: 0 minutes</span>
+    </div>
 
-  <!-- Insert number -->
-  Total Characters
+    <div id="stats-container">
+      <div id="stats-characters">
+         <span id="character-count">00</span><br>
+        <span class="stats-title">Total Characters</span>
+      </div>
+      <div id="stats-words">
+        <span id="word-count">00</span><br>
+        <span class="stats-title">Word Count</span>
+      </div>
+      <div id="stats-sentences">
+        <span id="sentence-count">00</span><br>
+        <span class="stats-title">Sentence Count</span>
+      </div>
+    </div>
 
-  <!-- Insert number -->
-  Word Count
+    <div id="density-container">
+      <h2>Letter Density</h2>
+      <div id="density-bars">
+        <div class="density-bar-row">
+          <span class="letter">A</span>
+          <div class="density-bar">
+            <div class="bar-progress"></div>
+          </div>
+          <div class="density">1140 (16.06%)</div>
+        </div>
+        <div class="density-bar-row">
+          <span class="letter">E</span>
+          <div class="density-bar">
+            <div class="bar-progress"></div>
+          </div>
+          <div class="density">1140 (16.06%)</div>
+        </div>
+        <div class="density-bar-row">
+          <span class="letter">F</span>
+          <div class="density-bar">
+            <div class="bar-progress"></div>
+          </div>
+          <div class="density">1140 (16.06%)</div>
+        </div>
+      </div>
+      <p id="see-more">See more ▽</p>
+      <p class="hidden">No characters found. Start typing to see letter density.</p>
+    </div>
 
-  <!-- Insert number -->
-  Sentence Count
-
-  Letter Density
-  No characters found. Start typing to see letter density.
+  </main>
 
   <script src="index.js"></script>
 </body>

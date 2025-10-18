@@ -1,1 +1,203 @@
-/*# sourceMappingURL=styles.css.map */
+* {
+  margin: 0;
+}
+
+@font-face {
+  font-family: dmsans;
+  src: url("../assets/fonts/DM_Sans/DMSans-VariableFont_opsz,wght.ttf");
+}
+.hidden {
+  display: none;
+}
+
+body {
+  background-image: url("../assets/images/bg-dark-theme.png");
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  flex-direction: column;
+  font-family: dmsans;
+}
+
+main {
+  width: 990px;
+  margin: 32px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: row;
+}
+header #dark-mode-container {
+  background-color: #2A2B37;
+  height: 44px;
+  width: 44px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  cursor: pointer;
+}
+
+h1 {
+  font-size: 64px;
+  letter-spacing: -1px;
+  text-align: center;
+  color: #F2F2F7;
+  font-weight: 550;
+  margin: 48px;
+}
+
+textarea {
+  background-color: #21222C;
+  border: 2px solid #2A2B37;
+  border-radius: 12px;
+  width: 100%;
+  height: 200px;
+  padding: 18px;
+  box-sizing: border-box;
+  color: #E4E4EF;
+  font-size: 20px;
+  line-height: 140%;
+  letter-spacing: -0.6px;
+}
+
+#options-container {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  flex-direction: row;
+  width: 100%;
+  position: relative;
+  font-size: 16px;
+  line-height: 130%;
+  letter-spacing: -0.6px;
+  color: #E4E4EF;
+  margin-top: 16px;
+}
+#options-container #checkboxes {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  flex-direction: row;
+}
+#options-container #checkboxes input {
+  margin-right: 10px;
+  -webkit-appearance: none;
+     -moz-appearance: none;
+          appearance: none;
+  height: 16px;
+  width: 16px;
+  border: 2px solid #E4E4EF;
+  border-radius: 4px;
+  cursor: pointer;
+}
+#options-container #checkboxes input:checked {
+  background-image: url("../assets/images/icon-check.svg");
+  background-color: #C27CF8;
+  border-color: #C27CF8;
+}
+#options-container #checkboxes label {
+  margin-right: 24px;
+  cursor: pointer;
+}
+#options-container span {
+  position: absolute;
+  right: 0;
+}
+
+#stats-container {
+  height: 150px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: row;
+  gap: 16px;
+  margin-top: 48px;
+  margin-bottom: 24px;
+  color: #12131A;
+}
+#stats-container div {
+  height: 100%;
+  width: 100%;
+  background-repeat: no-repeat;
+  background-position: 115%;
+  border-radius: 12px;
+  padding: 16px;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-direction: column;
+}
+#stats-container div #character-count, #stats-container div #word-count, #stats-container div #sentence-count {
+  font-weight: bold;
+  font-size: 64px;
+  line-height: 100%;
+  letter-spacing: -1px;
+}
+#stats-container div .stats-title {
+  font-size: 20px;
+  line-height: 140%;
+  letter-spacing: -0.6px;
+}
+#stats-container #stats-characters {
+  background-image: url("../assets/images/pattern-character-count.svg");
+  background-color: #D3A0FA;
+}
+#stats-container #stats-words {
+  background-image: url("../assets/images/pattern-word-count.svg");
+  background-color: #FF9F00;
+}
+#stats-container #stats-sentences {
+  background-image: url("../assets/images/pattern-sentence-count.svg");
+  background-color: #FE8159;
+}
+
+#density-container {
+  color: #E4E4EF;
+}
+#density-container h2 {
+  font-size: 24px;
+  line-height: 130%;
+  letter-spacing: -1px;
+  font-weight: 500;
+}
+#density-container #density-bars {
+  margin: 20px 0px;
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  flex-direction: column;
+  gap: 12px;
+}
+#density-container #density-bars .density-bar-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: row;
+  gap: 14px;
+}
+#density-container #density-bars .density-bar-row .density-bar {
+  background-color: #21222C;
+  height: 12px;
+  border-radius: 999px;
+  width: 86%;
+}
+#density-container #density-bars .density-bar-row .density-bar .bar-progress {
+  background-color: #D3A0FA;
+  height: 100%;
+  width: 30%;
+  border-radius: 999px;
+}
+#density-container p {
+  font-size: 16px;
+  line-height: 130%;
+  letter-spacing: -0.6px;
+}
+#density-container #see-more {
+  cursor: pointer;
+}/*# sourceMappingURL=styles.css.map */
